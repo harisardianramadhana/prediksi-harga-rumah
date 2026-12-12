@@ -1,0 +1,23 @@
+{
+  "info": {
+    "jumlah_data": 1500,
+    "data_latih": 1200,
+    "data_uji": 300,
+    "rata_rata_harga": 1041.11,
+    "harga_min": 180,
+    "harga_max": 1883
+  },
+  "metrik": {
+    "MAE": 71.82,
+    "MSE": 8226.80,
+    "RMSE": 90.70,
+    "R2": 0.9360
+  },
+  "_rentang_fitur": {
+    "luas_m2": [36, 250],
+    "kamar": [1, 6],
+    "kamar_mandi": [1, 4],
+    "usia_rumah": [0, 30],
+    "jarak_kota_km": [0.8, 20.0]
+  }
+}
